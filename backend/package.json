@@ -2,7 +2,6 @@
   "name": "recharge-bazaar-backend",
   "version": "1.0.0",
   "description": "Recharge Bazaar - Backend API",
-  "type": "module",
   "main": "src/server.ts",
   "scripts": {
     "start": "node dist/server.js",
@@ -21,7 +20,10 @@
   "devDependencies": {
     "typescript": "^5.2.2",
     "ts-node": "^10.9.1",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.17",
     "@types/express": "^4.17.21",
+    "@types/jsonwebtoken": "^9.0.7",
     "@types/node": "^20.8.0",
     "@types/pg": "^8.10.7"
   }
